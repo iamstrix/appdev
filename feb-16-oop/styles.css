@@ -1,0 +1,41 @@
+body {
+    margin: 0px;
+}
+
+.main {
+    height: 100vh;
+    width: 100%;
+    background: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-border {
+    display: flex;
+    height: 90%;
+    width: 90%;
+    background: green;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    height: 99%;
+    width: 99%;
+    background: yellow;
+}
+
+.menu-top {
+    display: flex;
+    height: 30%;
+    width: 100%;
+    background-color: whitesmoke;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    color: darkgreen;
+    font-weight: bold;
+}
